@@ -4,96 +4,51 @@
 
 # Developing in React Native
 
-**Apps mobile em React Native e Expo para educação, carreira, IoT e saúde.** Um app para criar currículos com IA, outro para estudar Arduino, outro para aprender algoritmos, apps que falam com plantas e telescópios por IoT, e as versões mobile dos projetos do LTD e do PetCare AI.
+**11 aplicativos em React Native e Expo.** Cada aplicativo faz parte de um sistema maior e é copiado do repositório de origem, então os dois andam juntos.
 
-[![Plataformas](https://img.shields.io/badge/Plataformas-Android_%C2%B7_iOS-3DDC84?style=for-the-badge&labelColor=1f2937)](#apps)
-[![Framework](https://img.shields.io/badge/Framework-Expo-000020?style=for-the-badge)](#stack)
-[![Build](https://img.shields.io/badge/Build-EAS-4630EB?style=for-the-badge)](#do-código-à-loja)
-[![NAF](https://img.shields.io/badge/NAF-APK_p%C3%BAblico-0B3D91?style=for-the-badge)](https://naf.ltdestacio.com.br)
+[![Site](https://img.shields.io/badge/Site-estevamsouza.com.br-111827?style=for-the-badge)](https://www.estevamsouza.com.br)
+[![Projetos](https://img.shields.io/badge/Projetos-vitrine-4f7872?style=for-the-badge)](https://projetos.sysresearch.com.br)
+[![GitHub](https://img.shields.io/badge/GitHub-estevam5s-181717?style=for-the-badge)](https://github.com/estevam5s)
 
-[Apps](#apps) · [Em números](#em-números) · [Do código à loja](#do-código-à-loja) · [Stack](#stack) · [Repositórios](#repositórios) · [Padrões](#padrões-dos-apps)
+[O que tem aqui](#o-que-tem-aqui) · [Em números](#em-números) · [Como o código chega aqui](#como-o-código-chega-aqui) · [Contato](#contato)
 
 </div>
 
 ---
 
-### Apps
+### O que tem aqui
 
-| Educação e carreira | IoT | Do ecossistema |
+| Aplicativo | O que faz | Repositório |
 |---|---|---|
-| **CurriculoBot**: cria, otimiza e gerencia currículos com IA | **IoT Plant**: umidade do solo, temperatura e luz por MQTT, com histórico e alertas | **SocialDev**: rede social de desenvolvedores do LTD |
-| **Arduino Study**: microcontroladores e IoT com IA, trilhas e projetos guiados | **IoT Telescope**: apontamento GOTO, catálogo de objetos e rastreamento de um telescópio motorizado | **NAF Digital**: agendamentos e atendimentos do Núcleo de Apoio Contábil e Fiscal |
-| **Algoritmos e Complexidade**: lições, Big O, exemplos e exercícios | | **Consultório**, **LLM Assistant** e **Tasks** do PetCare AI |
-| **VagasTI**: vagas de tecnologia, rede de contatos e perfil profissional | | |
+| [**AlexaIoT**](https://iot-fita-led-gules.vercel.app) | Fita de LED e cafeteira por voz, painel e aplicativo | `alexa-iot-app` (fechado) |
+| [**Financeiro**](https://dados.restpedacinhodoceu.com.br) | Vendas menos despesas, meta do mês, lançamentos e fechamento em PDF | `app-mobile-financeiro-pedacinho-do-ceu` (fechado) |
+| [**Gestão da Equipe**](https://funcionarios.restpedacinhodoceu.com.br) | Aplicativo da gestão de equipe do restaurante Pedacinho do Céu | `salario-funcionarios-app` (fechado) |
+| [**HelpDTI**](https://www.helpdti.com.br) | Base de conhecimento da equipe de TI no celular | `helpdti-app` (fechado) |
+| [**Meu Salário**](https://funcionarios.restpedacinhodoceu.com.br) | Ganhos, dias trabalhados, vales e pagamentos do funcionário | [`meu-salario`](https://github.com/developing-in-React-Native/meu-salario) |
+| [**PyTrack**](https://pytrack.com.br) | Aplicativo da plataforma de ensino de Python | `pytrack-app` (fechado) |
+| [**Tempero Chat da Equipe**](https://temperopdv.com.br) | Conversa entre as pessoas da equipe do Tempero PDV | `tempero-chat-equipe-app` (fechado) |
+| [**Tempero Salão**](https://temperopdv.com.br) | Atendimento de mesas do Tempero PDV | `tempero-salao-app` (fechado) |
+| [**Tempero Tarefas**](https://temperopdv.com.br) | Tarefas da equipe do Tempero PDV | `tempero-tarefas-app` (fechado) |
+| [**Vendas**](https://dados.restpedacinhodoceu.com.br) | Vendas do dia, comparativos e relatórios do Pedacinho do Céu | `apk-relatorio-vendas` (fechado) |
+| [**Zynio**](https://zynio.com.br) | Controle de ar-condicionado por infravermelho | `zynio-app` (fechado) |
 
 ### Em números
 
 | | |
 |---|---|
-| **11** apps | **6** apps próprios e **5** trazidos de outras organizações |
-| **2** plataformas a partir do mesmo código: Android e iOS | **2** apps de IoT que falam com hardware de verdade |
+| **11** repositórios | **1** aberto e **10** de código fechado |
 
-### Do código à loja
+**Linguagem principal:** TypeScript (7), JavaScript (4).
+
+### Como o código chega aqui
 
 ```mermaid
 flowchart LR
-  D["Código<br/>React Native + TypeScript"] --> G["Expo Go<br/>teste no aparelho"]
-  D --> E["EAS Build"]
-  E --> APK["APK<br/>distribuição direta"]
-  E --> AAB["AAB<br/>Google Play"]
-  E --> IPA["IPA<br/>App Store / TestFlight"]
-  D --> U["EAS Update<br/>correções sem nova versão"]
+  A["Commit em estevam5s"] --> B["Aviso do GitHub"] --> C["Espelho na VPS"] --> D["developing-in-React-Native"]
 ```
 
-### Stack
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![EAS Build](https://img.shields.io/badge/EAS_Build-000020?style=flat-square&logo=expo&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-### Repositórios
-
-#### Apps próprios
-
-| Repositório | O que tem | Acesso |
-|---|---|---|
-| [CurriculoBot](https://github.com/developing-in-React-Native/CurriculoBot) | CurriculoBot: app em React Native que usa inteligência artificial para criar, otimizar e gerenciar currículos, com modelos, sugestões de texto e exportação. | público |
-| [ArduinoStudy](https://github.com/developing-in-React-Native/ArduinoStudy) | Arduino Study App: app de estudo de microcontroladores e IoT com inteligência artificial, trilhas, projetos guiados, quizzes e explicações personalizadas. | privado |
-| [algoritmos-complexidade](https://github.com/developing-in-React-Native/algoritmos-complexidade) | App mobile para aprender algoritmos e programação: lições, notação Big O, exemplos de código, exercícios e progresso, em React Native, Expo e TypeScript. | privado |
-| [app-disciplina-estacio](https://github.com/developing-in-React-Native/app-disciplina-estacio) | VagasTI: app que conecta profissionais de tecnologia a vagas de emprego, com busca, rede de contatos, perfil profissional e integração com outras plataformas. | privado |
-| [iot-plant](https://github.com/developing-in-React-Native/iot-plant) | App de monitoramento de plantas com IoT: lê umidade do solo, temperatura e luz por MQTT, mostra o histórico, envia alertas e sugere cuidados com IA, com firmware para o sensor. | privado |
-| [iot-telescope-control](https://github.com/developing-in-React-Native/iot-telescope-control) | App para controlar um telescópio motorizado por IoT: apontamento GOTO, catálogo de objetos, rastreamento e conexão com o controlador, em React Native e Expo. | privado |
-
-#### Apps de outras organizações
-
-Forks das versões mobile do [LTD Estácio](https://github.com/ltd-estacio) e do [PetCare AI](https://github.com/PetCareAi), mantidos aqui junto dos outros apps.
-
-| Repositório | O que tem | Acesso |
-|---|---|---|
-| [social-dev](https://github.com/developing-in-React-Native/social-dev) | Fork do SocialDev Mobile: rede social para desenvolvedores, designers e estudantes, com feed, conexões, currículo com IA e preparação para entrevistas técnicas. | público · fork de [ltd-estacio/social-dev-app](https://github.com/ltd-estacio/social-dev-app) |
-| [naf](https://github.com/developing-in-React-Native/naf) | Fork do NAF Digital: app de gestão do Núcleo de Apoio Contábil e Fiscal, com agendamentos, atendimentos e acompanhamento por estudantes e coordenadores. | público · fork de [ltd-estacio/naf-app](https://github.com/ltd-estacio/naf-app) |
-| [consultorio](https://github.com/developing-in-React-Native/consultorio) | Fork do app de gestão de clínicas veterinárias e petshops: autenticação, dashboard, clientes, pets, histórico de consultas e armazenamento local. | público · fork de [PetCareAi/consultorio-app](https://github.com/PetCareAi/consultorio-app) |
-| [llm](https://github.com/developing-in-React-Native/llm) | Fork do LLM AI Assistant: assistente virtual mobile para empresas que responde perguntas de funcionários e clientes com base numa base de conhecimento própria, usando Gemini e Supabase. | público · fork de [PetCareAi/llm-app](https://github.com/PetCareAi/llm-app) |
-| [tasks](https://github.com/developing-in-React-Native/tasks) | Fork do app de autenticação e navegação em React Native com Expo: login, logout, tela de carregamento, gerenciamento de estado e navegação segura. | público · fork de [PetCareAi/tasks-app](https://github.com/PetCareAi/tasks-app) |
-
-### Padrões dos apps
-
-- **TypeScript** em todo app novo, com navegação por Expo Router ou React Navigation.
-- **Segredos fora do bundle**: o app só conhece chaves públicas; chamadas a IA passam por um backend.
-- **Dados locais** com AsyncStorage ou SecureStore (tokens sempre no SecureStore).
-- **Builds pelo EAS**: `eas build -p android --profile preview` para APK, `production` para AAB.
-- **Versão semântica** no `app.json` e changelog por release.
-- **pt-BR** na interface e acessibilidade com rótulos em todos os botões.
+O trabalho acontece em [`estevam5s`](https://github.com/estevam5s). A cada push, um serviço próprio recebe o aviso assinado do GitHub e atualiza a cópia daqui, sem ação manual. É mão única: mudança feita direto nesta organização é substituída na próxima atualização.
 
 ### Contato
 
-[estevamsouza.com.br](https://estevamsouza.com.br) · [GitHub @estevam5s](https://github.com/estevam5s) · [contato@estevamsouza.com.br](mailto:contato@estevamsouza.com.br)
-
-<sub>© Estevam Souza · Developing in React Native</sub>
+Dúvidas, propostas e avisos de segurança: [estevamsouza.com.br/contact](https://www.estevamsouza.com.br/contact).
